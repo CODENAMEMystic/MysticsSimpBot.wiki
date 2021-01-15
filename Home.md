@@ -1,7 +1,7 @@
 # Mystic's Simp Bot
-_Wiki Updated: 12/14/2020_
+_Wiki Updated: 1/15/2021_
 
-_Bot Version of Wiki Update: 1.0.0_
+_Bot Version of Wiki Update: 1.1.0_
 
 # Table Of Contents
 * About
