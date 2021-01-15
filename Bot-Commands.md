@@ -33,7 +33,7 @@ Here is the current available commands and usage of such for the current version
 
 ### User Interactions
 <details>
-<summary>poll</summary>
+<summary>poll*</summary>
 <strong>Usage:</strong> !poll [question]
 <br>
 - used to create a poll, creates thumbs up and down reaction on the message
@@ -57,49 +57,49 @@ Here is the current available commands and usage of such for the current version
 
 
 <details>
-<summary>stats</summary>
+<summary>stats*</summary>
 <strong>Usage:</strong> !stats
 <br>
 - (WIP feature) will be used to calculate server stats, amount of users, messages sent in each channel as well as server as a whole, number of roles in server, etc
 </details>
 
 <details>
-<summary>save</summary>
+<summary>save*</summary>
 <strong>Usage:</strong> !save
 <br>
 - used to save servers.json
 </details>
 
 <details>
-<summary>load</summary>
+<summary>load*</summary>
 <strong>Usage:</strong> !load
 <br>
 - used to load servers.json
 </details>
 
 <details>
-<summary>new</summary>
+<summary>new*</summary>
 <strong>Usage:</strong> !new
 <br>
 - used to create / update servers.json
 </details>
 
 <details>
-<summary>testOut</summary>
+<summary>testOut*</summary>
 <strong>Usage:</strong> !testOut
 <br>
 - used as a test command, will be deleted in future
 </details>
 
 <details>
-<summary>oldstats</summary>
+<summary>oldstats*</summary>
 <strong>Usage:</strong> !oldstats
 <br>
 - used in old bot to see the # of messages sent, voice chat time records, etc
 </details>
 
 <details>
-<summary>userstats</summary>
+<summary>userstats*</summary>
 <strong>Usage:</strong> !userstats
 <br>
 - the attempted updated version of "oldstats" within the migrated bot
@@ -123,3 +123,6 @@ Here is the current available commands and usage of such for the current version
 <br>
 - used to change bot's listening activity status
 </details>
+
+***
+Any features noted with a <strong>*</strong> is contained in experimental versions however not implemented in stable versions
