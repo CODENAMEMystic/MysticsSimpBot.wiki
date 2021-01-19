@@ -3,7 +3,7 @@ _Wiki Updated: 1/18/2021_
 
 _Bot Version of Wiki Update: 1.2.2_
 
-Updates & Patch posts: [View Post](https://strangeislandstudios.com/mystics-simp-bot)
+**Updates & Patch posts: [View Post](https://strangeislandstudios.com/mystics-simp-bot)**
 
 # Table Of Contents
 * About
