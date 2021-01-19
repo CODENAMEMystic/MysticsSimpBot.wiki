@@ -5,8 +5,13 @@ _Bot Version of Wiki Update: 1.2.2_
 
 # Table Of Contents
 * About
+* Current Features
+  * Known Issues
 * [Commands](https://github.com/Tanner1638/MysticsSimpBot/wiki/Bot-Commands)
-  * Admin
+  * Music Player
+  * User Commands
+  * Admin Commands
+  * Bot Dev Commands
 * Changes
 * Current Features
 * Future Features
@@ -14,6 +19,7 @@ _Bot Version of Wiki Update: 1.2.2_
 * Setup
 
 ***
+![Simp Bot Update v1.2.2](https://img1.wsimg.com/isteam/ip/c7c67010-cae9-48bb-a26b-a232351c12cd/MysticSimpBot%20Update%20v1.2.2.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1280)
 
 ## About
 Mystic's Simp Bot is developed with the purpose to reduce the need for multiple bots. The end goal is to have a bot that will serve to be an all-purpose bot, unlike other bots that focus or specialize in certain features.
