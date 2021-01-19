@@ -1,7 +1,7 @@
 # Mystic's Simp Bot
-_Wiki Updated: 1/15/2021_
+_Wiki Updated: 1/18/2021_
 
-_Bot Version of Wiki Update: 1.1.0_
+_Bot Version of Wiki Update: 1.2.2_
 
 # Table Of Contents
 * About
@@ -46,17 +46,21 @@ You can also give them roles right after they join or just simply give them a wa
 
 ***
 
-# Current Features: v1.1.0
+# Current Features: v1.2.2
 * **Music Player**
-  * Play youtube videos through !play command with valid youtube link. 
+  * Play youtube videos through !play command with valid youtube link.
+* **Polls** - Create simple polls with the !poll command. The bot will send a message and react with  👍 and  👎.
+* **Reaction Roles** - Create & react to emoji to receive specified roles. (see "Known Issues" below)
+* **Member Join & Leave Notifications*** - (see "Known Issues" below)
 
-## Changes
-* Added YouTube video player API and commands !play, !skip, !stop 
-* Added ability to change bot's playing and listening activity status
-* Added !ping to test bot's functionality
+## Known Issues:
+* Reaction Role only collects the variables but does not function to actively create a reaction on the specified message nor does it give you roles just yet. The current issue holding this feature back is the incomplete ability to confirm the information the user supplies is valid (valid channel, message, emoji, role, and action)
+* The bot currently lacks the ability for owners to specify which channel to post these notifications in. The only channel name the bot will accept is "userlogs" This will be updated in future versions.
 
 
-## [Commands](https://github.com/Tanner1638/MysticsSimpBot/wiki/Bot-Commands) - Click for usage details
+***
+
+# [Commands](https://github.com/Tanner1638/MysticsSimpBot/wiki/Bot-Commands) - Click for usage details
 <details>
 <summary>Music Player</summary>
 <ul>
@@ -67,17 +71,32 @@ You can also give them roles right after they join or just simply give them a wa
 </details>
 
 <details>
-<summary>Developer</summary>
+<summary>User Interactions</summary>
 <ul>
-<li>ping</li>
+<li>stats</li>
+<li>admin</li>
+<li>poll</li>
 </ul>
 </details>
 
 <details>
-<summary>Dev Bot Interactions</summary>
+<summary>Developer</summary>
+<ul>
+<li>ping</li>
+<li>emoji react</li>
+</ul>
+</details>
+
+<details>
+<summary>Bot Developer Interactions</summary>
 <ul>
 <li>playing</li>
 <li>listening</li>
+<li>save</li>
+<li>load</li>
+<li>new</li>
+<li>test</li>
+<li>disabledstats</li>
 </ul>
 </details>
 
@@ -92,7 +111,7 @@ You can also give them roles right after they join or just simply give them a wa
 * Auto Roles
 * Levels and XP
 * Moderation Features
-* Announcements / Notifications
+* Announcements / Notifications - WIP
 
 ## Potential Features
 * Currency System to allow for exclusive rewards, perks, etc
@@ -100,11 +119,18 @@ You can also give them roles right after they join or just simply give them a wa
 
 ***
 
-## Features Needing Tweaking
-* Music Player
+## WIP / Features Needing Tweaking
+* **Music Player**
   * The music player currently only plays valid YouTube video links (ex: !play youtube.com/videoLinkHere). I desire for the bot to be able to accept non-link searches (ex: !play [My song search here])
   * Additionally I would like to be able to extend the music player to accept Spotify songs as well if not other music streaming platforms
+* **User Interactions**
+  * **Stats command** will be updated to eventually show other nerdy information such as messages sent, voice chat time, longest voice chat session. - Potentially will add the ability for users to calculate their average messages per (day/week/month).
+* **Bot Developer Interactions**
+  * **Reaction Roles** is WIP. Currently just saves variables (w/o checking validity). **Tasks Left:** 1. Check if message-id is valid, 2. check if emoji is valid, 3. check if the role is valid, 4. react to message with emoji, 5. assign role on user interaction.
+  * **User joins & leave notifications** cant be dynamically assigned to the bot. The only channel it will send "User ${member} has joined" or left is under a channel named "userlog". - This will be updated eventually to allow for admins to specify which channel to send these notifications to. 
+  * Personal DM to users on join or leave needs to be configured correctly for use outside of personal server. (Custom join and leave messages per each server)
 
 ***
 
 ## Setup
+* Create a channel named "userlog" to receive notifications of when users join or leave the Discord server.
