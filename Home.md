@@ -1,7 +1,7 @@
 # Mystic's Simp Bot
-_Wiki Updated: 1/18/2021_
+_Wiki Updated: 1/21/2021_
 
-_Bot Version of Wiki Update: 1.2.2_
+_Bot Version of Wiki Update: 2.0.0_
 
 **Updates & Patch posts: [View Post](https://strangeislandstudios.com/mystics-simp-bot)**
 
@@ -21,7 +21,7 @@ _Bot Version of Wiki Update: 1.2.2_
 * Setup
 
 ***
-![Simp Bot Update v1.2.2](https://img1.wsimg.com/isteam/ip/c7c67010-cae9-48bb-a26b-a232351c12cd/MysticSimpBot%20Update%20v1.2.2.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1280)
+![Simp Bot Update v2.0.0](https://img1.wsimg.com/isteam/ip/c7c67010-cae9-48bb-a26b-a232351c12cd/Mystic%20Simp%20Bot%20Update%20v2.0.0.png/:/cr=t:0%25,l:0%25,w:100%25,h:100%25/rs=w:1280)
 
 ## About
 Mystic's Simp Bot is developed with the purpose to reduce the need for multiple bots. The end goal is to have a bot that will serve to be an all-purpose bot, unlike other bots that focus or specialize in certain features.
@@ -54,15 +54,15 @@ You can also give them roles right after they join or just simply give them a wa
 
 ***
 
-# Current Features: v1.2.2
+# Current Features: v2.0.0
 * **Music Player**
-  * Play youtube videos through !play command with valid youtube link.
-* **Polls** - Create simple polls with the !poll command. The bot will send a message and react with  👍 and  👎.
+  * Play YouTube videos through !play command with a valid youtube link or search!.
 * **Reaction Roles** - Create & react to emoji to receive specified roles. (see "Known Issues" below)
 * **Member Join & Leave Notifications*** - (see "Known Issues" below)
+* **Admin Commands**
 
 ## Known Issues:
-* Reaction Role only collects the variables but does not function to actively create a reaction on the specified message nor does it give you roles just yet. The current issue holding this feature back is the incomplete ability to confirm the information the user supplies is valid (valid channel, message, emoji, role, and action)
+* This version of **Reaction Role** is currently only a static form of the feature. There is no way to create new reaction roles at this moment.
 * The bot currently lacks the ability for owners to specify which channel to post these notifications in. The only channel name the bot will accept is "userlogs" This will be updated in future versions.
 
 
@@ -73,38 +73,25 @@ You can also give them roles right after they join or just simply give them a wa
 <summary>Music Player</summary>
 <ul>
 <li>play</li>
-<li>skip</li>
 <li>stop</li>
 </ul>
 </details>
 
 <details>
-<summary>User Interactions</summary>
-<ul>
-<li>stats</li>
-<li>admin</li>
-<li>poll</li>
-</ul>
-</details>
-
-<details>
-<summary>Developer</summary>
+<summary>Admin</summary>
 <ul>
 <li>ping</li>
-<li>emoji react</li>
+<li>permissiontest</li>
+<li>kick</li>
+<li>ban</li>
+<li>clear</li>
 </ul>
 </details>
 
 <details>
 <summary>Bot Developer Interactions</summary>
 <ul>
-<li>playing</li>
-<li>listening</li>
-<li>save</li>
-<li>load</li>
-<li>new</li>
-<li>test</li>
-<li>disabledstats</li>
+<li>embedtest</li>
 </ul>
 </details>
 
@@ -129,13 +116,13 @@ You can also give them roles right after they join or just simply give them a wa
 
 ## WIP / Features Needing Tweaking
 * **Music Player**
-  * The music player currently only plays valid YouTube video links (ex: !play youtube.com/videoLinkHere). I desire for the bot to be able to accept non-link searches (ex: !play [My song search here])
-  * Additionally I would like to be able to extend the music player to accept Spotify songs as well if not other music streaming platforms
+  * After the last ytdl update & discord API update music bot no longer seems to be working. I need to look into this.
+  * I would like to be able to extend the music player to accept Spotify songs as well if not other music streaming platforms
 * **User Interactions**
   * **Stats command** will be updated to eventually show other nerdy information such as messages sent, voice chat time, longest voice chat session. - Potentially will add the ability for users to calculate their average messages per (day/week/month).
 * **Bot Developer Interactions**
-  * **Reaction Roles** is WIP. Currently just saves variables (w/o checking validity). **Tasks Left:** 1. Check if message-id is valid, 2. check if emoji is valid, 3. check if the role is valid, 4. react to message with emoji, 5. assign role on user interaction.
-  * **User joins & leave notifications** cant be dynamically assigned to the bot. The only channel it will send "User ${member} has joined" or left is under a channel named "userlog". - This will be updated eventually to allow for admins to specify which channel to send these notifications to. 
+  * **Reaction Roles** is WIP. It is currently a local feature that will not work on any other servers.
+  * **User joins & leave notifications** cant be dynamically assigned to a given channel through the bot. The only channel it will send "User ${member} has joined" or left is under a channel named "userlog". - This will be updated eventually to allow for admins to specify which channel to send these notifications to.  
   * Personal DM to users on join or leave needs to be configured correctly for use outside of personal server. (Custom join and leave messages per each server)
 
 ***
